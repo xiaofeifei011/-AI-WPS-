@@ -1,0 +1,16 @@
+[Unit]
+Description=UNITV Yangshipin TV Remote Service
+After=graphical-session.target network.target
+
+[Service]
+Type=simple
+User=tianhuilai
+WorkingDirectory=/home/tianhuilai/Desktop
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/tianhuilai/.Xauthority
+ExecStart=/home/tianhuilai/Desktop/myenv/bin/python3 /home/tianhuilai/Desktop/UNITV.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
